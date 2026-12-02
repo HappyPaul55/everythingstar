@@ -3,18 +3,21 @@
   <rect width="64" height="64" fill="#0C0D0A" />
   <g transform="translate(9.6 9.6) scale(0.7)">
     <rect width="64" height="64" rx="14" fill="#FFD400" />
+    <!-- The same tight, centred E★ lockup, unzoomed to stay in the safe zone. -->
     <text
       x="20"
-      y="44"
+      y="42.2"
       text-anchor="middle"
       fill="#0C0D0A"
       font-family="'Permanent Marker','Segoe UI',ui-sans-serif,system-ui,sans-serif"
       font-weight="400"
       font-size="30"
     >E</text>
-    <path
-      d="M44 23 L46.704 29.279 L53.511 29.910 L48.375 34.421 L49.878 41.090 L44 37.6 L38.122 41.090 L39.625 34.421 L34.489 29.910 L41.296 29.279 Z"
-      fill="#0C0D0A"
-    />
+    <g transform="translate(-4.5 0)">
+      <path
+        d="M44 23 L46.704 29.279 L53.511 29.910 L48.375 34.421 L49.878 41.090 L44 37.6 L38.122 41.090 L39.625 34.421 L34.489 29.910 L41.296 29.279 Z"
+        fill="#0C0D0A"
+      />
+    </g>
   </g>
 </svg>

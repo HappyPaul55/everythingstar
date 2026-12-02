@@ -17,7 +17,7 @@ export const TITLE_SOFT_LIMIT = 60;
  * under the old URL. It lives here so the head and the browser test share one
  * number rather than pinning it twice.
  */
-export const OG_IMAGE_VERSION = "4";
+export const OG_IMAGE_VERSION = "5";
 
 /** What a description needs to say something — and before a result truncates it. */
 export const DESCRIPTION_MIN = 120;
